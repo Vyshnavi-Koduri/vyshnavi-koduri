@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi there! 👋 I'm Vyshnavi
 
-<!--
-**Vyshnavi-Koduri/vyshnavi-koduri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Electronics and Communication Engineering Graduate (2026)
 
-Here are some ideas to get you started:
+💻 Interested in Software Development, Programming, and Technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently improving my programming, problem-solving, and data analysis skills.
+
+## 🛠️ Skills & Tools
+
+- **Programming:** C, Python, SQL
+- **Spreadsheets:** WPS Spreadsheets
+- **VLSI Tools:** Cadence Virtuoso, Synopsys Custom Compiler
+- **Other Tools:** GitHub, MATLAB
+
+## 🚀 Projects
+
+### 1. Personal Finance Management System
+A spreadsheet-based project to track income and expenses, analyze monthly spending, and visualize financial data through an interactive dashboard.
+
+**Tools:** WPS Spreadsheets
+
+[View Project](https://github.com/Vyshnavi-Koduri/Personal-Finance-Management-System)
+
+## 🎯 Currently Learning
+
+- Software Development
+- Data Analysis
+- Python Programming
+- Git and GitHub
+
+## 📫 Connect With Me
+
+- GitHub: [Vyshnavi-Koduri](https://github.com/Vyshnavi-Koduri)
+
+---
+
+⭐ Thanks for visiting my profile!
